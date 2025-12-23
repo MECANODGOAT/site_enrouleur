@@ -1,0 +1,2043 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dérouleur-Enrouleur Automatique | Solution Professionnelle Anti-Torsion</title>
+    <meta name="description" content="Dérouleur-enrouleur automatique 100% mécanique avec bras guide oscillant et système anti-torsion pour professionnels. Innovation brevetée made in Morocco.">
+    <meta name="keywords" content="dérouleur, enrouleur, câble, automatique, anti-torsion, professionnel, Maroc, Casablanca">
+    <meta name="author" content="DerouleurAuto.ma">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Variables et reset */
+        :root {
+            --primary: #2c3e50;
+            --secondary: #e74c3c;
+            --accent: #3498db;
+            --whatsapp: #25D366;
+            --light: #f8f9fa;
+            --dark: #1a252f;
+            --gray: #6c757d;
+            --success: #27ae60;
+            --warning: #f39c12;
+            --shadow: 0 4px 12px rgba(0,0,0,0.1);
+            --transition: all 0.3s ease;
+            --border-radius: 8px;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: #333;
+            line-height: 1.6;
+            background-color: #f5f7fa;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            background-color: var(--secondary);
+            color: white;
+            border: none;
+            border-radius: var(--border-radius);
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 1rem;
+        }
+        
+        .btn:hover {
+            background-color: #c0392b;
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        
+        .btn-outline {
+            background-color: transparent;
+            border: 2px solid var(--secondary);
+            color: var(--secondary);
+        }
+        
+        .btn-outline:hover {
+            background-color: var(--secondary);
+            color: white;
+        }
+        
+        .btn-primary {
+            background-color: var(--accent);
+        }
+        
+        .btn-primary:hover {
+            background-color: #2980b9;
+        }
+        
+        .btn-whatsapp {
+            background-color: var(--whatsapp);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        
+        .btn-whatsapp:hover {
+            background-color: #128C7E;
+        }
+        
+        /* Header et Navigation */
+        header {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .top-bar {
+            background-color: var(--primary);
+            color: white;
+            padding: 8px 0;
+            font-size: 0.9rem;
+        }
+        
+        .top-bar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .contact-info {
+            display: flex;
+            gap: 20px;
+        }
+        
+        .contact-info i {
+            margin-right: 5px;
+        }
+        
+        .whatsapp-link {
+            color: var(--whatsapp);
+            font-weight: 600;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .whatsapp-link:hover {
+            color: #128C7E;
+        }
+        
+        .main-nav {
+            padding: 15px 0;
+        }
+        
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--primary);
+        }
+        
+        .logo h1 {
+            font-size: 1.5rem;
+            margin-bottom: 0;
+        }
+        
+        .logo i {
+            color: var(--secondary);
+            font-size: 1.8rem;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 500;
+            transition: var(--transition);
+            padding: 5px 0;
+            position: relative;
+        }
+        
+        .nav-links a:hover {
+            color: var(--secondary);
+        }
+        
+        .nav-links a.active {
+            color: var(--secondary);
+        }
+        
+        .nav-links a.active::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: var(--secondary);
+        }
+        
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .cart-icon {
+            position: relative;
+            font-size: 1.3rem;
+            color: var(--primary);
+        }
+        
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background-color: var(--secondary);
+            color: white;
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--primary);
+            cursor: pointer;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(44, 62, 80, 0.9), rgba(44, 62, 80, 0.8)), url('https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+        
+        .hero h2 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            opacity: 0.9;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 30px;
+        }
+        
+        /* Features Section */
+        .features {
+            padding: 80px 0;
+            background-color: white;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .section-title h2 {
+            font-size: 2.2rem;
+            color: var(--primary);
+            position: relative;
+            display: inline-block;
+            padding-bottom: 15px;
+        }
+        
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--secondary);
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .feature-card {
+            background-color: white;
+            border-radius: var(--border-radius);
+            padding: 30px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            text-align: center;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+        
+        .feature-icon {
+            font-size: 3rem;
+            color: var(--accent);
+            margin-bottom: 20px;
+        }
+        
+        .feature-card h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+        
+        /* Products Section */
+        .products {
+            padding: 80px 0;
+            background-color: #f8f9fa;
+        }
+        
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        
+        .product-card {
+            background-color: white;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        
+        .product-img {
+            height: 200px;
+            background-color: #eee;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .product-img img {
+            max-width: 100%;
+            max-height: 100%;
+            transition: transform 0.5s ease;
+        }
+        
+        .product-card:hover .product-img img {
+            transform: scale(1.05);
+        }
+        
+        .product-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background-color: var(--secondary);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+        
+        .product-info {
+            padding: 20px;
+        }
+        
+        .product-info h3 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            height: 3rem;
+            overflow: hidden;
+        }
+        
+        .product-description {
+            color: var(--gray);
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+            height: 4rem;
+            overflow: hidden;
+        }
+        
+        .product-price {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+        
+        .product-price span {
+            font-size: 1rem;
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-left: 10px;
+        }
+        
+        .product-actions {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .product-actions .btn {
+            flex: 1;
+            padding: 10px;
+            font-size: 0.9rem;
+        }
+        
+        /* WhatsApp Floating Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 1000;
+        }
+        
+        .whatsapp-button {
+            background-color: var(--whatsapp);
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .whatsapp-button:hover {
+            background-color: #128C7E;
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+        }
+        
+        .whatsapp-tooltip {
+            position: absolute;
+            right: 70px;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: var(--primary);
+            color: white;
+            padding: 8px 15px;
+            border-radius: var(--border-radius);
+            font-size: 0.9rem;
+            white-space: nowrap;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+        }
+        
+        .whatsapp-button:hover + .whatsapp-tooltip {
+            opacity: 1;
+            visibility: visible;
+            right: 75px;
+        }
+        
+        /* Calculator Section */
+        .calculator {
+            padding: 80px 0;
+            background-color: white;
+        }
+        
+        .calculator-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            padding: 40px;
+        }
+        
+        .form-group {
+            margin-bottom: 25px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--primary);
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: var(--border-radius);
+            font-family: 'Open Sans', sans-serif;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+        
+        .form-control:focus {
+            border-color: var(--accent);
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+        }
+        
+        .range-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .range-value {
+            min-width: 50px;
+            text-align: center;
+            font-weight: 600;
+            color: var(--primary);
+        }
+        
+        .range-slider {
+            flex: 1;
+            -webkit-appearance: none;
+            height: 6px;
+            background: #ddd;
+            border-radius: 3px;
+            outline: none;
+        }
+        
+        .range-slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 20px;
+            height: 20px;
+            background-color: var(--accent);
+            border-radius: 50%;
+            cursor: pointer;
+        }
+        
+        .calculation-result {
+            background-color: #e8f4fc;
+            border-radius: var(--border-radius);
+            padding: 25px;
+            margin-top: 30px;
+            border-left: 4px solid var(--accent);
+        }
+        
+        .result-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+        }
+        
+        .result-total {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 2px solid rgba(0,0,0,0.1);
+        }
+        
+        /* How It Works Section */
+        .how-it-works {
+            padding: 80px 0;
+            background-color: #f8f9fa;
+        }
+        
+        .steps {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin-top: 50px;
+        }
+        
+        .step {
+            text-align: center;
+            max-width: 200px;
+        }
+        
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background-color: var(--accent);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin: 0 auto 20px;
+        }
+        
+        .step h4 {
+            margin-bottom: 10px;
+        }
+        
+        /* Cart Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .modal.active {
+            display: flex;
+        }
+        
+        .modal-content {
+            background-color: white;
+            border-radius: var(--border-radius);
+            width: 90%;
+            max-width: 800px;
+            max-height: 80vh;
+            overflow-y: auto;
+            position: relative;
+        }
+        
+        .modal-header {
+            padding: 20px;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .modal-header h3 {
+            margin-bottom: 0;
+        }
+        
+        .close-modal {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--gray);
+        }
+        
+        .modal-body {
+            padding: 20px;
+        }
+        
+        .cart-items {
+            margin-bottom: 30px;
+        }
+        
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .cart-item-info h4 {
+            margin-bottom: 5px;
+        }
+        
+        .cart-item-price {
+            font-weight: 600;
+            color: var(--primary);
+        }
+        
+        .cart-item-quantity {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .quantity-btn {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background-color: #f1f1f1;
+            border: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+        
+        .cart-item-remove {
+            background: none;
+            border: none;
+            color: var(--secondary);
+            cursor: pointer;
+            font-size: 1.2rem;
+        }
+        
+        .cart-summary {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: var(--border-radius);
+        }
+        
+        .summary-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+        
+        .summary-total {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--primary);
+            border-top: 2px solid #ddd;
+            padding-top: 15px;
+            margin-top: 15px;
+        }
+        
+        /* Contact Section */
+        .contact {
+            padding: 80px 0;
+            background-color: white;
+        }
+        
+        .contact-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 50px;
+        }
+        
+        .contact-info h3 {
+            margin-bottom: 20px;
+        }
+        
+        .contact-detail {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 20px;
+        }
+        
+        .contact-detail i {
+            color: var(--accent);
+            font-size: 1.2rem;
+            margin-right: 15px;
+            margin-top: 5px;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--primary);
+            color: white;
+            padding: 60px 0 20px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-column h4 {
+            color: white;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-column h4::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 2px;
+            background-color: var(--secondary);
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .footer-links a:hover {
+            color: white;
+            padding-left: 5px;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: rgba(255,255,255,0.7);
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .hero h2 {
+                font-size: 2.3rem;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .hero-buttons .btn {
+                width: 80%;
+                max-width: 300px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .nav-links {
+                position: fixed;
+                top: 120px;
+                left: 0;
+                width: 100%;
+                background-color: white;
+                flex-direction: column;
+                align-items: center;
+                padding: 20px;
+                box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+                transform: translateY(-100%);
+                opacity: 0;
+                transition: var(--transition);
+                z-index: 999;
+            }
+            
+            .nav-links.active {
+                transform: translateY(0);
+                opacity: 1;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                gap: 5px;
+            }
+            
+            .hero h2 {
+                font-size: 2rem;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            
+            .whatsapp-float {
+                bottom: 20px;
+                right: 20px;
+            }
+            
+            .whatsapp-button {
+                width: 50px;
+                height: 50px;
+                font-size: 1.7rem;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .container {
+                padding: 0 15px;
+            }
+            
+            .hero {
+                padding: 70px 0;
+            }
+            
+            .hero h2 {
+                font-size: 1.8rem;
+            }
+            
+            .features, .products, .calculator, .how-it-works, .contact {
+                padding: 60px 0;
+            }
+            
+            .calculator-container {
+                padding: 25px;
+            }
+            
+            .modal-content {
+                width: 95%;
+            }
+        }
+        
+        /* Utility Classes */
+        .text-center {
+            text-align: center;
+        }
+        
+        .mt-4 {
+            margin-top: 2rem;
+        }
+        
+        .mb-4 {
+            margin-bottom: 2rem;
+        }
+        
+        .py-4 {
+            padding-top: 2rem;
+            padding-bottom: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="contact-info">
+                <span><i class="fas fa-phone"></i> +212 639-339680 | +212 622-938816</span>
+                <span><i class="fas fa-envelope"></i> derouleur.auto.ma@gmail.com</span>
+            </div>
+            <div class="top-bar-actions">
+                <a href="https://wa.me/212639339680" class="whatsapp-link" target="_blank">
+                    <i class="fab fa-whatsapp"></i> WhatsApp: +212 639-339680
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header>
+        <nav class="main-nav">
+            <div class="container nav-container">
+                <a href="#" class="logo">
+                    <i class="fas fa-cogs"></i>
+                    <h1>DerouleurAuto<span style="color: var(--secondary);">.ma</span></h1>
+                </a>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu principal">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#accueil" class="active">Accueil</a></li>
+                    <li><a href="#produits">Produits</a></li>
+                    <li><a href="#innovation">Innovation</a></li>
+                    <li><a href="#configurateur">Configurateur</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="https://wa.me/212639339680" target="_blank" class="whatsapp-nav">
+                        <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <a href="#" class="cart-icon" id="cartIcon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                    <a href="#contact" class="btn">Devis en ligne</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- WhatsApp Floating Button -->
+    <div class="whatsapp-float">
+        <a href="https://wa.me/212639339680?text=Bonjour,%20je%20suis%20intéressé(e)%20par%20le%20dérouleur-enrouleur%20automatique" 
+           class="whatsapp-button" 
+           target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <div class="whatsapp-tooltip">Contactez-nous sur WhatsApp</div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="accueil">
+        <div class="container">
+            <h2>Dérouleur-Enrouleur Automatique de Câbles</h2>
+            <p>La solution 100% mécanique innovante avec bras guide oscillant et système anti-torsion pour les professionnels exigeants.</p>
+            <div class="hero-buttons">
+                <a href="#produits" class="btn">Découvrir nos produits</a>
+                <a href="#configurateur" class="btn btn-outline">Configurer votre solution</a>
+                <a href="https://wa.me/212639339680?text=Bonjour,%20je%20suis%20intéressé(e)%20par%20le%20dérouleur-enrouleur%20automatique" 
+                   class="btn btn-whatsapp" target="_blank">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>Notre Innovation Unique</h2>
+                <p>Trois innovations mécaniques révolutionnaires pour un enroulement parfait</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-wave-square"></i>
+                    </div>
+                    <h3>Bras Guide Oscillant</h3>
+                    <p>Système mécanique breveté qui distribue le câble uniformément sur toute la largeur du tambour, sans moteur électrique.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-ban"></i>
+                    </div>
+                    <h3>Système Anti-Torsion</h3>
+                    <p>Anneau rotatif monté sur roulement qui élimine les nœuds et le grillage des câbles pendant l'enroulement.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-hand-paper"></i>
+                    </div>
+                    <h3>Enroulement Manuel Assisté</h3>
+                    <p>Tambour monté sur roulements à billes pour une friction minimale et un effort réduit de 70%.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="produits">
+        <div class="container">
+            <div class="section-title">
+                <h2>Notre Catalogue Produits</h2>
+                <p>Solutions adaptées à chaque besoin professionnel</p>
+            </div>
+            
+            <div class="products-grid" id="productsGrid">
+                <!-- Produits chargés dynamiquement -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculator/Configurator Section -->
+    <section class="calculator" id="configurateur">
+        <div class="container">
+            <div class="section-title">
+                <h2>Configurateur de Solution</h2>
+                <p>Personnalisez votre dérouleur-enrouleur selon vos besoins spécifiques</p>
+            </div>
+            
+            <div class="calculator-container">
+                <form id="configuratorForm">
+                    <div class="form-group">
+                        <label for="cableLength">Longueur de câble (mètres)</label>
+                        <div class="range-container">
+                            <input type="range" class="range-slider" id="cableLength" min="10" max="100" value="50" step="5">
+                            <span class="range-value" id="cableLengthValue">50 m</span>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="cableDiameter">Diamètre du câble (mm)</label>
+                        <select class="form-control" id="cableDiameter">
+                            <option value="8">8 mm (Standard)</option>
+                            <option value="10">10 mm (Moyen)</option>
+                            <option value="12">12 mm (Épais)</option>
+                            <option value="15">15 mm (Industriel)</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="mountingType">Type de fixation</label>
+                        <select class="form-control" id="mountingType">
+                            <option value="mur">Murale</option>
+                            <option value="sol">Au sol</option>
+                            <option value="roulettes">Sur roulettes</option>
+                            <option value="camion">Pour camion/atelier mobile</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="quantity">Quantité</label>
+                        <input type="number" class="form-control" id="quantity" min="1" max="100" value="1">
+                    </div>
+                    
+                    <div class="calculation-result">
+                        <h3>Devis estimatif</h3>
+                        <div class="result-item">
+                            <span>Produit de base</span>
+                            <span id="basePrice">1 800 MAD</span>
+                        </div>
+                        <div class="result-item">
+                            <span>Options sélectionnées</span>
+                            <span id="optionsPrice">0 MAD</span>
+                        </div>
+                        <div class="result-item">
+                            <span>Quantité</span>
+                            <span id="quantityDisplay">1 unité</span>
+                        </div>
+                        <div class="result-total">
+                            <span>TOTAL HT</span>
+                            <span id="totalPrice">1 800 MAD</span>
+                        </div>
+                    </div>
+                    
+                    <div class="text-center mt-4">
+                        <button type="button" class="btn" id="addToCartBtn">Ajouter au panier</button>
+                        <button type="button" class="btn btn-primary" id="requestQuoteBtn">Demander un devis détaillé</button>
+                        <a href="https://wa.me/212639339680?text=Bonjour,%20je%20suis%20intéressé(e)%20par%20le%20dérouleur-enrouleur%20automatique.%20J'ai%20configuré%20un%20produit%20avec%20les%20paramètres%20suivants:%20Longueur:%2050m,%20Diamètre:%208mm,%20Fixation:%20Murale" 
+                           class="btn btn-whatsapp" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Demander sur WhatsApp
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="innovation">
+        <div class="container">
+            <div class="section-title">
+                <h2>Comment ça fonctionne</h2>
+                <p>Un système mécanique ingénieux pour un enroulement parfait</p>
+            </div>
+            
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h4>Rotation manuelle</h4>
+                    <p>L'utilisateur tourne la manivelle ergonomique</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h4>Transformation mécanique</h4>
+                    <p>Le système bielle-manivelle transforme la rotation en oscillation</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h4>Guidage automatique</h4>
+                    <p>Le bras guide distribue le câble uniformément sur le tambour</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h4>Anti-torsion</h4>
+                    <p>L'anneau rotatif élimine les nœuds et torsions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contactez-nous</h2>
+                <p>Des questions ? Notre équipe technique est à votre disposition</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Informations de contact</h3>
+                    <div class="contact-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Adresse</h4>
+                            <p>Zone Industrielle Ain Sebaa<br>Sidi Bernoussi, Casablanca</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Carte Interactive -->
+                    <div class="contact-detail" style="align-items: flex-start;">
+                        <i class="fas fa-map-marked-alt" style="color: var(--accent);"></i>
+                        <div>
+                            <h4>Nous situer sur la carte</h4>
+                            <p>Cliquez sur la carte ci-dessous pour ouvrir l'itinéraire dans Google Maps.</p>
+                            <a href="https://maps.app.goo.gl/vwCScZRatSmode6y9" target="_blank" style="display: block; margin-top: 10px; border-radius: var(--border-radius); overflow: hidden; box-shadow: var(--shadow);">
+                                <!-- Image générique de carte - Remplacez par une image réelle ou une capture d'écran -->
+                                <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                     alt="Carte pour Zone Industrielle Ain Sebaa, Sidi Bernoussi, Casablanca" 
+                                     style="width: 100%; height: auto; display: block; transition: var(--transition);">
+                                <div style="background-color: var(--primary); color: white; text-align: center; padding: 10px; font-weight: 600;">
+                                    <i class="fas fa-external-link-alt"></i> Ouvrir dans Google Maps
+                                </div>
+                            </a>
+                            <p style="font-size: 0.9rem; color: var(--gray); margin-top: 5px;">Zone Industrielle Ain Sebaa - Sidi Bernoussi, Casablanca, Maroc</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Téléphone</h4>
+                            <p>+212 639-339680<br>+212 622-938816</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>derouleur.auto.ma@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <h4>WhatsApp Direct</h4>
+                            <p>
+                                <a href="https://wa.me/212639339680" 
+                                   class="btn btn-whatsapp" 
+                                   style="padding: 8px 15px; font-size: 0.9rem; margin-top: 5px;"
+                                   target="_blank">
+                                    <i class="fab fa-whatsapp"></i> Cliquer pour WhatsApp
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Heures d'ouverture</h4>
+                            <p>Lundi - Vendredi: 8h00 - 18h00<br>Samedi: 9h00 - 13h00</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Demande de devis professionnel</h3>
+                    <form id="quoteForm">
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Nom complet *" required id="name">
+                        </div>
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Entreprise *" required id="company">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Email *" required id="email">
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" class="form-control" placeholder="Téléphone *" required id="phone">
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" rows="5" placeholder="Votre message ou spécifications techniques *" required id="message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Envoyer la demande</button>
+                        <a href="https://wa.me/212639339680?text=Bonjour,%20je%20suis%20intéressé(e)%20par%20le%20dérouleur-enrouleur%20automatique.%20Je%20souhaite%20recevoir%20un%20devis%20professionnel." 
+                           class="btn btn-whatsapp" target="_blank" style="margin-top: 10px;">
+                            <i class="fab fa-whatsapp"></i> Demander sur WhatsApp
+                        </a>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>DerouleurAuto.ma</h4>
+                    <p>Solution innovante d'enroulage de câbles 100% mécanique pour les professionnels du BTP, de l'industrie et de la maintenance.</p>
+                    <div class="social-links" style="margin-top: 15px;">
+                        <a href="#" style="color: white; margin-right: 15px; font-size: 1.2rem;"><i class="fab fa-facebook"></i></a>
+                        <a href="#" style="color: white; margin-right: 15px; font-size: 1.2rem;"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" style="color: white; margin-right: 15px; font-size: 1.2rem;"><i class="fab fa-youtube"></i></a>
+                        <a href="https://wa.me/212639339680" style="color: var(--whatsapp); margin-right: 15px; font-size: 1.2rem;" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Liens rapides</h4>
+                    <ul class="footer-links">
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#produits">Produits</a></li>
+                        <li><a href="#innovation">Notre innovation</a></li>
+                        <li><a href="#configurateur">Configurateur</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Nos produits</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Modèle Standard</a></li>
+                        <li><a href="#">Modèle Professionnel</a></li>
+                        <li><a href="#">Modèle Industriel</a></li>
+                        <li><a href="#">Accessoires</a></li>
+                        <li><a href="#">Pièces de rechange</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Contact Direct</h4>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt" style="margin-right: 8px;"></i> Zone Industrielle Ain Sebaa, Sidi Bernoussi, Casablanca</li>
+                        <li><i class="fas fa-phone" style="margin-right: 8px;"></i> +212 639-339680</li>
+                        <li><i class="fas fa-phone" style="margin-right: 8px;"></i> +212 622-938816</li>
+                        <li><i class="fas fa-envelope" style="margin-right: 8px;"></i> derouleur.auto.ma@gmail.com</li>
+                        <li>
+                            <a href="https://wa.me/212639339680" 
+                               style="color: var(--whatsapp); font-weight: bold;"
+                               target="_blank">
+                                <i class="fab fa-whatsapp" style="margin-right: 8px;"></i> WhatsApp Direct
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 DerouleurAuto.ma - Tous droits réservés | Solution brevetée</p>
+                <p>Dérouleur-Enrouleur Automatique de Câbles avec Bras Guide Oscillant et Système Anti-Torsion</p>
+                <p style="margin-top: 10px;">Zone Industrielle Ain Sebaa - Sidi Bernoussi, Casablanca - Projet d'innovation industrielle</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="modal" id="cartModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Votre panier</h3>
+                <button class="close-modal" id="closeModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="cart-items" id="cartItems">
+                    <!-- Items du panier chargés dynamiquement -->
+                    <p class="text-center" id="emptyCartMessage">Votre panier est vide</p>
+                </div>
+                
+                <div class="cart-summary" id="cartSummary" style="display: none;">
+                    <div class="summary-row">
+                        <span>Sous-total</span>
+                        <span id="cartSubtotal">0 MAD</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Livraison (estimée)</span>
+                        <span id="cartShipping">150 MAD</span>
+                    </div>
+                    <div class="summary-total">
+                        <span>TOTAL HT</span>
+                        <span id="cartTotal">0 MAD</span>
+                    </div>
+                    
+                    <div class="text-center mt-4">
+                        <button class="btn" id="checkoutBtn">Procéder au paiement</button>
+                        <a href="https://wa.me/212639339680?text=Bonjour,%20je%20suis%20intéressé(e)%20par%20le%20dérouleur-enrouleur%20automatique.%20J'ai%20des%20articles%20dans%20mon%20panier%20et%20je%20souhaite%20finaliser%20la%20commande." 
+                           class="btn btn-whatsapp" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Commander via WhatsApp
+                        </a>
+                        <button class="btn btn-outline" id="continueShoppingBtn">Continuer mes achats</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Données des produits
+        const products = [
+            {
+                id: 1,
+                name: "Modèle Standard",
+                description: "Dérouleur-enrouleur automatique pour usage professionnel général. Capacité: 50m.",
+                price: 1800,
+                originalPrice: 2200,
+                badge: "BESTSELLER",
+                image: "https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+            },
+            {
+                id: 2,
+                name: "Modèle Professionnel",
+                description: "Version renforcée pour ateliers et chantiers intensifs. Capacité: 80m.",
+                price: 2500,
+                originalPrice: 3000,
+                badge: "PRO",
+                image: "https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+            },
+            {
+                id: 3,
+                name: "Modèle Industriel",
+                description: "Pour environnements industriels exigeants. Capacité: 100m, acier galvanisé.",
+                price: 3500,
+                originalPrice: 4200,
+                badge: "INDUSTRIE",
+                image: "https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+            },
+            {
+                id: 4,
+                name: "Kit Accessoires",
+                description: "Supports muraux, roulettes, protections et pièces de rechange.",
+                price: 450,
+                originalPrice: 600,
+                badge: "ACCESSOIRES",
+                image: "https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+            }
+        ];
+
+        // Panier
+        let cart = [];
+        
+        // Éléments DOM
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.getElementById('navLinks');
+        const cartIcon = document.getElementById('cartIcon');
+        const cartCount = document.querySelector('.cart-count');
+        const cartModal = document.getElementById('cartModal');
+        const closeModal = document.getElementById('closeModal');
+        const cartItems = document.getElementById('cartItems');
+        const cartSummary = document.getElementById('cartSummary');
+        const emptyCartMessage = document.getElementById('emptyCartMessage');
+        const productsGrid = document.getElementById('productsGrid');
+        const configuratorForm = document.getElementById('configuratorForm');
+        const addToCartBtn = document.getElementById('addToCartBtn');
+        const requestQuoteBtn = document.getElementById('requestQuoteBtn');
+        const quoteForm = document.getElementById('quoteForm');
+        const checkoutBtn = document.getElementById('checkoutBtn');
+        const continueShoppingBtn = document.getElementById('continueShoppingBtn');
+        
+        // Sliders et valeurs
+        const cableLengthSlider = document.getElementById('cableLength');
+        const cableLengthValue = document.getElementById('cableLengthValue');
+        const quantityInput = document.getElementById('quantity');
+        const quantityDisplay = document.getElementById('quantityDisplay');
+        const basePrice = document.getElementById('basePrice');
+        const optionsPrice = document.getElementById('optionsPrice');
+        const totalPrice = document.getElementById('totalPrice');
+        const cartSubtotal = document.getElementById('cartSubtotal');
+        const cartShipping = document.getElementById('cartShipping');
+        const cartTotal = document.getElementById('cartTotal');
+        
+        // Variables pour le configurateur
+        let configuratorBasePrice = 1800;
+        let configuratorOptionsPrice = 0;
+        let configuratorTotalPrice = 1800;
+        
+        // Initialisation
+        document.addEventListener('DOMContentLoaded', function() {
+            // Charger les produits
+            loadProducts();
+            
+            // Charger le panier depuis le localStorage
+            loadCartFromStorage();
+            
+            // Mettre à jour l'affichage du panier
+            updateCartDisplay();
+            
+            // Configurer les événements
+            setupEventListeners();
+            
+            // Initialiser le configurateur
+            initConfigurator();
+        });
+        
+        // Charger les produits
+        function loadProducts() {
+            productsGrid.innerHTML = '';
+            
+            products.forEach(product => {
+                const productCard = document.createElement('div');
+                productCard.className = 'product-card';
+                productCard.innerHTML = `
+                    <div class="product-img">
+                        <div class="product-badge">${product.badge}</div>
+                        <img src="${product.image}" alt="${product.name}">
+                    </div>
+                    <div class="product-info">
+                        <h3>${product.name}</h3>
+                        <p class="product-description">${product.description}</p>
+                        <div class="product-price">
+                            ${product.price.toLocaleString()} MAD
+                            ${product.originalPrice ? `<span>${product.originalPrice.toLocaleString()} MAD</span>` : ''}
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn btn-outline view-details" data-id="${product.id}">Détails</button>
+                            <button class="btn add-to-cart" data-id="${product.id}">Ajouter au panier</button>
+                        </div>
+                    </div>
+                `;
+                
+                productsGrid.appendChild(productCard);
+            });
+            
+            // Ajouter les événements aux boutons des produits
+            document.querySelectorAll('.add-to-cart').forEach(button => {
+                button.addEventListener('click', function() {
+                    const productId = parseInt(this.getAttribute('data-id'));
+                    addProductToCart(productId);
+                });
+            });
+            
+            document.querySelectorAll('.view-details').forEach(button => {
+                button.addEventListener('click', function() {
+                    const productId = parseInt(this.getAttribute('data-id'));
+                    showProductDetails(productId);
+                });
+            });
+        }
+        
+        // Initialiser le configurateur
+        function initConfigurator() {
+            // Mettre à jour la valeur du slider
+            cableLengthValue.textContent = cableLengthSlider.value + ' m';
+            
+            // Écouter les changements du slider
+            cableLengthSlider.addEventListener('input', function() {
+                cableLengthValue.textContent = this.value + ' m';
+                updateConfiguratorPrice();
+                updateWhatsAppLink();
+            });
+            
+            // Écouter les changements des autres inputs
+            document.getElementById('cableDiameter').addEventListener('change', function() {
+                updateConfiguratorPrice();
+                updateWhatsAppLink();
+            });
+            
+            document.getElementById('mountingType').addEventListener('change', function() {
+                updateConfiguratorPrice();
+                updateWhatsAppLink();
+            });
+            
+            quantityInput.addEventListener('input', function() {
+                quantityDisplay.textContent = this.value + ' unité' + (this.value > 1 ? 's' : '');
+                updateConfiguratorPrice();
+                updateWhatsAppLink();
+            });
+            
+            // Initialiser l'affichage de la quantité
+            quantityDisplay.textContent = quantityInput.value + ' unité';
+            
+            // Mettre à jour le lien WhatsApp initial
+            updateWhatsAppLink();
+        }
+        
+        // Mettre à jour le lien WhatsApp avec les paramètres du configurateur
+        function updateWhatsAppLink() {
+            const cableLength = cableLengthSlider.value;
+            const cableDiameter = document.getElementById('cableDiameter').value;
+            const mountingType = document.getElementById('mountingType').value;
+            const quantity = quantityInput.value;
+            
+            // Obtenir le nom de la fixation
+            const mountingTypeName = getMountingTypeName(mountingType);
+            
+            // Créer le message WhatsApp
+            const message = `Bonjour, je suis intéressé(e) par le dérouleur-enrouleur automatique. J'ai configuré un produit avec les paramètres suivants:%0A%0A` +
+                           `• Longueur: ${cableLength}m%0A` +
+                           `• Diamètre: ${cableDiameter}mm%0A` +
+                           `• Fixation: ${mountingTypeName}%0A` +
+                           `• Quantité: ${quantity} unité(s)%0A%0A` +
+                           `Prix estimé: ${configuratorTotalPrice.toLocaleString()} MAD HT%0A%0A` +
+                           `Merci de me contacter pour plus d'informations.`;
+            
+            // Mettre à jour tous les liens WhatsApp du configurateur
+            const whatsappLinks = document.querySelectorAll('#configurateur .btn-whatsapp');
+            whatsappLinks.forEach(link => {
+                link.href = `https://wa.me/212639339680?text=${message}`;
+            });
+        }
+        
+        // Mettre à jour le prix du configurateur
+        function updateConfiguratorPrice() {
+            const cableLength = parseInt(cableLengthSlider.value);
+            const cableDiameter = parseInt(document.getElementById('cableDiameter').value);
+            const mountingType = document.getElementById('mountingType').value;
+            const quantity = parseInt(quantityInput.value);
+            
+            // Calculer le prix de base selon la longueur
+            let basePriceValue = 1800;
+            if (cableLength > 80) basePriceValue = 3500;
+            else if (cableLength > 50) basePriceValue = 2500;
+            
+            // Calculer les options
+            let optionsPriceValue = 0;
+            
+            // Supplément pour diamètre
+            if (cableDiameter === 12) optionsPriceValue += 200;
+            else if (cableDiameter === 15) optionsPriceValue += 400;
+            
+            // Supplément pour type de fixation
+            if (mountingType === 'roulettes') optionsPriceValue += 300;
+            else if (mountingType === 'camion') optionsPriceValue += 500;
+            
+            // Calculer le total
+            const totalPriceValue = (basePriceValue + optionsPriceValue) * quantity;
+            
+            // Mettre à jour les variables
+            configuratorBasePrice = basePriceValue;
+            configuratorOptionsPrice = optionsPriceValue;
+            configuratorTotalPrice = totalPriceValue;
+            
+            // Mettre à jour l'affichage
+            basePrice.textContent = basePriceValue.toLocaleString() + ' MAD';
+            optionsPrice.textContent = optionsPriceValue.toLocaleString() + ' MAD';
+            totalPrice.textContent = totalPriceValue.toLocaleString() + ' MAD';
+        }
+        
+        function getMountingTypeName(type) {
+            switch(type) {
+                case 'mur': return 'Murale';
+                case 'sol': return 'Au sol';
+                case 'roulettes': return 'Sur roulettes';
+                case 'camion': return 'Pour camion';
+                default: return 'Standard';
+            }
+        }
+        
+        // Configurer les événements
+        function setupEventListeners() {
+            // Menu mobile
+            mobileMenuBtn.addEventListener('click', function() {
+                navLinks.classList.toggle('active');
+                this.innerHTML = navLinks.classList.contains('active') 
+                    ? '<i class="fas fa-times"></i>' 
+                    : '<i class="fas fa-bars"></i>';
+            });
+            
+            // Fermer le menu en cliquant sur un lien
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.addEventListener('click', function() {
+                    navLinks.classList.remove('active');
+                    mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+                });
+            });
+            
+            // Panier
+            cartIcon.addEventListener('click', function(e) {
+                e.preventDefault();
+                openCartModal();
+            });
+            
+            closeModal.addEventListener('click', closeCartModal);
+            
+            // Fermer le modal en cliquant en dehors
+            cartModal.addEventListener('click', function(e) {
+                if (e.target === cartModal) {
+                    closeCartModal();
+                }
+            });
+            
+            // Configurateur
+            addToCartBtn.addEventListener('click', addConfiguratorToCart);
+            requestQuoteBtn.addEventListener('click', requestQuote);
+            
+            // Formulaire de contact
+            quoteForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                submitQuoteRequest();
+            });
+            
+            // Panier
+            checkoutBtn.addEventListener('click', proceedToCheckout);
+            continueShoppingBtn.addEventListener('click', closeCartModal);
+            
+            // Mettre à jour le lien WhatsApp du formulaire de contact
+            document.getElementById('message').addEventListener('input', function() {
+                updateContactWhatsAppLink();
+            });
+        }
+        
+        // Mettre à jour le lien WhatsApp du formulaire de contact
+        function updateContactWhatsAppLink() {
+            const name = document.getElementById('name').value || '';
+            const company = document.getElementById('company').value || '';
+            const message = document.getElementById('message').value || '';
+            
+            const whatsappMessage = `Bonjour, je suis ${name} de ${company}.%0A%0A${message.replace(/\n/g, '%0A')}`;
+            
+            const whatsappLinks = document.querySelectorAll('#contact .btn-whatsapp');
+            whatsappLinks.forEach(link => {
+                link.href = `https://wa.me/212639339680?text=${encodeURIComponent(whatsappMessage)}`;
+            });
+        }
+        
+        // Gestion du panier
+        function loadCartFromStorage() {
+            const savedCart = localStorage.getItem('derouleurCart');
+            if (savedCart) {
+                cart = JSON.parse(savedCart);
+            }
+        }
+        
+        function saveCartToStorage() {
+            localStorage.setItem('derouleurCart', JSON.stringify(cart));
+        }
+        
+        function updateCartDisplay() {
+            // Mettre à jour le compteur
+            const totalItems = cart.reduce((total, item) => total + item.quantity, 0);
+            cartCount.textContent = totalItems;
+            
+            // Afficher/masquer le badge si vide
+            cartCount.style.display = totalItems > 0 ? 'flex' : 'none';
+        }
+        
+        function addProductToCart(productId) {
+            const product = products.find(p => p.id === productId);
+            if (!product) return;
+            
+            // Vérifier si le produit est déjà dans le panier
+            const existingItemIndex = cart.findIndex(item => item.id === productId && !item.isConfigurator);
+            
+            if (existingItemIndex !== -1) {
+                // Augmenter la quantité
+                cart[existingItemIndex].quantity += 1;
+            } else {
+                // Ajouter le produit
+                cart.push({
+                    id: productId,
+                    name: product.name,
+                    price: product.price,
+                    quantity: 1,
+                    isConfigurator: false
+                });
+            }
+            
+            // Sauvegarder et mettre à jour
+            saveCartToStorage();
+            updateCartDisplay();
+            
+            // Afficher une notification
+            showNotification(`${product.name} ajouté au panier`);
+        }
+        
+        function addConfiguratorToCart() {
+            const cableLength = parseInt(cableLengthSlider.value);
+            const cableDiameter = parseInt(document.getElementById('cableDiameter').value);
+            const mountingType = document.getElementById('mountingType').value;
+            const quantity = parseInt(quantityInput.value);
+            
+            // Nom basé sur les options
+            let productName = 'Dérouleur-enrouleur personnalisé';
+            if (cableLength > 80) productName = 'Modèle Industriel personnalisé';
+            else if (cableLength > 50) productName = 'Modèle Professionnel personnalisé';
+            else productName = 'Modèle Standard personnalisé';
+            
+            // Ajouter les détails
+            const details = [
+                `Longueur: ${cableLength}m`,
+                `Diamètre: ${cableDiameter}mm`,
+                `Fixation: ${getMountingTypeName(mountingType)}`
+            ];
+            
+            // Ajouter au panier
+            cart.push({
+                id: Date.now(), // ID unique
+                name: productName,
+                price: configuratorTotalPrice / quantity, // Prix unitaire
+                quantity: quantity,
+                isConfigurator: true,
+                details: details,
+                totalPrice: configuratorTotalPrice
+            });
+            
+            // Sauvegarder et mettre à jour
+            saveCartToStorage();
+            updateCartDisplay();
+            
+            // Afficher une notification
+            showNotification('Configuration ajoutée au panier');
+            
+            // Ouvrir le panier
+            openCartModal();
+        }
+        
+        function removeFromCart(itemId) {
+            cart = cart.filter(item => item.id !== itemId);
+            saveCartToStorage();
+            updateCartDisplay();
+            renderCartItems();
+        }
+        
+        function updateCartItemQuantity(itemId, newQuantity) {
+            if (newQuantity < 1) {
+                removeFromCart(itemId);
+                return;
+            }
+            
+            const itemIndex = cart.findIndex(item => item.id === itemId);
+            if (itemIndex !== -1) {
+                cart[itemIndex].quantity = newQuantity;
+                saveCartToStorage();
+                updateCartDisplay();
+                renderCartItems();
+            }
+        }
+        
+        function renderCartItems() {
+            cartItems.innerHTML = '';
+            
+            if (cart.length === 0) {
+                emptyCartMessage.style.display = 'block';
+                cartSummary.style.display = 'none';
+                return;
+            }
+            
+            emptyCartMessage.style.display = 'none';
+            cartSummary.style.display = 'block';
+            
+            let subtotal = 0;
+            
+            cart.forEach(item => {
+                const itemTotal = item.totalPrice || (item.price * item.quantity);
+                subtotal += itemTotal;
+                
+                const cartItem = document.createElement('div');
+                cartItem.className = 'cart-item';
+                cartItem.innerHTML = `
+                    <div class="cart-item-info">
+                        <h4>${item.name}</h4>
+                        ${item.details ? item.details.map(detail => `<p style="font-size: 0.9rem; color: #666;">${detail}</p>`).join('') : ''}
+                        <div class="cart-item-price">${item.price.toLocaleString()} MAD/unité</div>
+                    </div>
+                    <div class="cart-item-quantity">
+                        <button class="quantity-btn decrease" data-id="${item.id}">-</button>
+                        <span>${item.quantity}</span>
+                        <button class="quantity-btn increase" data-id="${item.id}">+</button>
+                        <button class="cart-item-remove" data-id="${item.id}">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </div>
+                `;
+                
+                cartItems.appendChild(cartItem);
+            });
+            
+            // Calculer les totaux
+            const shipping = 150;
+            const total = subtotal + shipping;
+            
+            // Mettre à jour l'affichage des totaux
+            cartSubtotal.textContent = subtotal.toLocaleString() + ' MAD';
+            cartShipping.textContent = shipping.toLocaleString() + ' MAD';
+            cartTotal.textContent = total.toLocaleString() + ' MAD';
+            
+            // Ajouter les événements aux boutons
+            document.querySelectorAll('.decrease').forEach(button => {
+                button.addEventListener('click', function() {
+                    const itemId = parseInt(this.getAttribute('data-id'));
+                    const item = cart.find(item => item.id === itemId);
+                    if (item) {
+                        updateCartItemQuantity(itemId, item.quantity - 1);
+                    }
+                });
+            });
+            
+            document.querySelectorAll('.increase').forEach(button => {
+                button.addEventListener('click', function() {
+                    const itemId = parseInt(this.getAttribute('data-id'));
+                    const item = cart.find(item => item.id === itemId);
+                    if (item) {
+                        updateCartItemQuantity(itemId, item.quantity + 1);
+                    }
+                });
+            });
+            
+            document.querySelectorAll('.cart-item-remove').forEach(button => {
+                button.addEventListener('click', function() {
+                    const itemId = parseInt(this.getAttribute('data-id'));
+                    removeFromCart(itemId);
+                });
+            });
+        }
+        
+        // Modal du panier
+        function openCartModal() {
+            cartModal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            renderCartItems();
+        }
+        
+        function closeCartModal() {
+            cartModal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+        
+        // Autres fonctions
+        function showProductDetails(productId) {
+            const product = products.find(p => p.id === productId);
+            if (!product) return;
+            
+            const whatsappMessage = `Bonjour, je suis intéressé(e) par le produit: ${product.name} (${product.price.toLocaleString()} MAD).%0A%0APouvez-vous me donner plus d'informations techniques ?`;
+            const whatsappLink = `https://wa.me/212639339680?text=${encodeURIComponent(whatsappMessage)}`;
+            
+            const response = confirm(`Détails du produit: ${product.name}\n\n${product.description}\n\nPrix: ${product.price.toLocaleString()} MAD\n\nCliquez sur OK pour contacter notre équipe technique sur WhatsApp.`);
+            
+            if (response) {
+                window.open(whatsappLink, '_blank');
+            }
+        }
+        
+        function requestQuote() {
+            const cableLength = parseInt(cableLengthSlider.value);
+            const cableDiameter = parseInt(document.getElementById('cableDiameter').value);
+            const mountingType = document.getElementById('mountingType').value;
+            const quantity = parseInt(quantityInput.value);
+            
+            // Créer un message de demande de devis
+            const message = `Bonjour,\n\nJe souhaite recevoir un devis détaillé pour la configuration suivante:\n\n` +
+                          `• Longueur de câble: ${cableLength}m\n` +
+                          `• Diamètre du câble: ${cableDiameter}mm\n` +
+                          `• Type de fixation: ${getMountingTypeName(mountingType)}\n` +
+                          `• Quantité: ${quantity} unité(s)\n` +
+                          `\nPrix estimé: ${configuratorTotalPrice.toLocaleString()} MAD HT\n\n` +
+                          `Merci de me contacter pour finaliser ce devis.\n\nCordialement,`;
+            
+            // Rediriger vers le formulaire de contact avec les données pré-remplies
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+            
+            // Pré-remplir le formulaire
+            setTimeout(() => {
+                const textarea = document.getElementById('message');
+                if (textarea) {
+                    textarea.value = message;
+                    textarea.focus();
+                    updateContactWhatsAppLink();
+                }
+            }, 500);
+        }
+        
+        function submitQuoteRequest() {
+            // Récupérer les données du formulaire
+            const name = document.getElementById('name').value || '';
+            const company = document.getElementById('company').value || '';
+            const email = document.getElementById('email').value || '';
+            const phone = document.getElementById('phone').value || '';
+            const message = document.getElementById('message').value || '';
+            
+            // Simuler l'envoi
+            showNotification('Votre demande de devis a été envoyée avec succès ! Notre équipe vous contactera dans les 24h.');
+            
+            // Réinitialiser le formulaire
+            quoteForm.reset();
+        }
+        
+        function proceedToCheckout() {
+            if (cart.length === 0) {
+                showNotification('Votre panier est vide');
+                return;
+            }
+            
+            // Créer un message WhatsApp avec le contenu du panier
+            let whatsappMessage = "Bonjour, je souhaite commander les articles suivants:%0A%0A";
+            
+            cart.forEach((item, index) => {
+                whatsappMessage += `${index + 1}. ${item.name}%0A`;
+                if (item.details) {
+                    item.details.forEach(detail => {
+                        whatsappMessage += `   ${detail}%0A`;
+                    });
+                }
+                whatsappMessage += `   Quantité: ${item.quantity}%0A`;
+                whatsappMessage += `   Prix: ${(item.price * item.quantity).toLocaleString()} MAD%0A%0A`;
+            });
+            
+            whatsappMessage += `Total: ${document.getElementById('cartTotal').textContent}%0A%0A`;
+            whatsappMessage += "Merci de me contacter pour finaliser la commande.";
+            
+            const whatsappLink = `https://wa.me/212639339680?text=${encodeURIComponent(whatsappMessage)}`;
+            
+            // Rediriger vers WhatsApp
+            window.open(whatsappLink, '_blank');
+            
+            // Vider le panier après la commande
+            cart = [];
+            saveCartToStorage();
+            updateCartDisplay();
+            closeCartModal();
+        }
+        
+        function showNotification(message) {
+            // Créer une notification temporaire
+            const notification = document.createElement('div');
+            notification.style.cssText = `
+                position: fixed;
+                top: 20px;
+                right: 20px;
+                background-color: var(--success);
+                color: white;
+                padding: 15px 25px;
+                border-radius: var(--border-radius);
+                box-shadow: var(--shadow);
+                z-index: 3000;
+                animation: slideIn 0.3s ease, fadeOut 0.3s ease 2.7s forwards;
+                max-width: 300px;
+            `;
+            
+            notification.textContent = message;
+            document.body.appendChild(notification);
+            
+            // Supprimer après 3 secondes
+            setTimeout(() => {
+                if (notification.parentNode) {
+                    notification.parentNode.removeChild(notification);
+                }
+            }, 3000);
+            
+            // Ajouter les animations CSS
+            const style = document.createElement('style');
+            style.textContent = `
+                @keyframes slideIn {
+                    from { transform: translateX(100%); opacity: 0; }
+                    to { transform: translateX(0); opacity: 1; }
+                }
+                @keyframes fadeOut {
+                    from { opacity: 1; }
+                    to { opacity: 0; }
+                }
+            `;
+            document.head.appendChild(style);
+        }
+    </script>
+</body>
+</html>
